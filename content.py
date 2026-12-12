@@ -137,3 +137,52 @@ ROUNDUPS = [
   "how": "We include a watch only when at least two published reviews of the same model exist and we can quote what they say. We link every source so you can read it yourself. We do not copy prices, because they change daily; use the button to see the current price on Amazon.",
  },
 ]
+
+ROUNDUPS.append({
+  "slug": "best-budget-anc-earbuds-india",
+  "title": "Best budget earbuds with noise cancellation in India: a shortlist from published reviews",
+  "desc": "Two budget true wireless earbuds with active noise cancellation, what reviewers agree on, where they disagree, and who should skip each.",
+  "intro": "We have not tested these earbuds ourselves. This page reads published reviews and spec sheets and tells you where they agree and where they split. We list two pairs because we only include a pair when we can point to real reviews of it.",
+  "verdict": "Pick the CMF Buds 2a if sound quality and ANC matter most and you do not make many calls. Pick the Realme Buds T310 if you want the strongest ANC claim and more microphones, and read the call quality warning first.",
+  "picks": [
+   {
+    "name": "CMF Buds 2a",
+    "search": "CMF Buds 2a",
+    "label": "Best for sound",
+    "specs": [
+      ("Driver", "12.4 mm dynamic"),
+      ("Noise cancellation", "Hybrid ANC, listed at 42 dB"),
+      ("Microphones", "4"),
+      ("Battery (Tom's Guide test)", "35.5 hours with ANC off, 23 hours with ANC on, case included"),
+      ("Connection", "Dual device connection"),
+    ],
+    "spec_src": ("Tom's Guide review", "https://www.tomsguide.com/audio/earbuds/cmf-buds-2a-review"),
+    "agree": "Tom's Guide calls them some of the finest budget earbuds, with audio that leans on Dirac tuning, customisable ANC and dual connection. Reviewers on the Nothing Community, a review programme run with the maker, also praise the sound and ANC for the price.",
+    "agree_src": [("Tom's Guide", "https://www.tomsguide.com/audio/earbuds/cmf-buds-2a-review"), ("Nothing Community review", "https://nothing.community/d/37175/1")],
+    "split": "Calls are the weak point. A community reviewer says people can hear you but the voice is a bit muddy. Both Tom's Guide and the community reviewers list the missing in-ear detection as a downside, and Tom's Guide adds that the buds feel plasticky. Note that the community reviewers received their units from the maker.",
+    "split_src": [("Nothing Community call test", "https://nothing.community/d/38844-cmf-buds-2a-review-excellent-value-for-money"), ("Tom's Guide", "https://www.tomsguide.com/audio/earbuds/cmf-buds-2a-review")],
+    "for": "People who mainly listen to music or podcasts, want effective ANC on a commute, and use two devices such as a phone and a laptop.",
+    "skip": "Anyone who takes many calls in noisy places, or who wants the music to pause when a bud is removed.",
+   },
+   {
+    "name": "Realme Buds T310",
+    "search": "Realme Buds T310",
+    "label": "Best for ANC claim and battery",
+    "specs": [
+      ("Driver", "12.4 mm dynamic bass driver"),
+      ("Noise cancellation", "46 dB hybrid ANC with transparency mode"),
+      ("Microphones", "Six in total, with AI call noise reduction"),
+      ("Water and dust rating", "IP55"),
+      ("Battery claim", "Up to 40 hours with the case (maker's claim)"),
+    ],
+    "spec_src": ("YugaTech spec sheet", "https://www.yugatech.com/spec/realme-buds-t310/"),
+    "agree": "Gadget Pilipinas scored it 8.6 out of 10 after measuring it on a frequency response tester and found adjustable sound signatures through the Realme Link app. ZeeBiz describes comfortable, light buds with effective noise cancellation and the IP55 rating.",
+    "agree_src": [("Gadget Pilipinas", "https://gadgetpilipinas.net/realme-buds-t310-review"), ("ZeeBiz", "https://zeebiz.com/technology/reviews/photo-gallery-realme-buds-t310-quick-review-a-competitively-priced-device-with-a-high-utility-factor-315191")],
+    "split": "Reviewers disagree on calls and ANC strength. YugaTech says the microphones cancel outside noise as advertised, while AudioPick says ANC and calls may not be as strong as expected in real use. Treat the 46 dB figure as a lab number, not a promise.",
+    "split_src": [("YugaTech", "https://yugatech.com/go/fzki"), ("AudioPick", "https://audiopick.in/reviews/realme-buds-t310-review/")],
+    "for": "Buyers who want a long battery, a water-resistant rating and a large driver for bass, and who mostly use ANC for music.",
+    "skip": "People whose main need is dependable call quality in noisy streets, since reviewers do not agree on it.",
+   },
+  ],
+  "how": "We include a pair only when at least two published reviews of the same model exist and we can quote what they say. We link every source so you can read it yourself. Where a reviewer received the product from the maker, we say so. We do not copy prices, because they change daily; use the button to see the current price on Amazon.",
+})
