@@ -23,7 +23,7 @@ p{margin:0 0 14px;max-width:68ch}.lead{font-size:19px;color:var(--mut);max-width
 .disc{border-left:4px solid var(--rule);padding:2px 0 2px 14px;font-size:14px;color:var(--mut);margin:22px 0}
 .verdict{background:var(--mark);border:2px solid var(--ink);border-radius:2px;padding:16px 20px;margin:26px 0;box-shadow:6px 6px 0 var(--blue)}
 .verdict b{font:800 15px var(--f1);display:block;margin-bottom:4px}
-.herowrap{background:var(--blue);color:#fff;border-bottom:3px solid var(--ink);overflow:hidden}.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:24px;align-items:center;padding:44px 20px 50px;max-width:1000px;margin:0 auto}.hero h1{margin:0 0 16px;font-size:clamp(36px,6.4vw,64px);background:none;display:block;color:#fff}.hero .lead{color:#dfe3ff;max-width:46ch;margin:0}.hero b.m{background:var(--mark);color:var(--ink);padding:0 8px;display:inline-block;transform:rotate(-1.5deg)}.heroart{position:relative}.heroart svg{width:100%;height:auto;display:block}.stickers{position:absolute;inset:0;pointer-events:none}.st{position:absolute;border:3px solid var(--ink);border-radius:16px;padding:12px 16px;font:800 20px/1.15 var(--f1);color:var(--ink);box-shadow:5px 5px 0 var(--ink)}.st small{display:block;font:600 13px var(--f2);margin-top:4px}.st{font-size:17px;padding:9px 13px}.st.a{background:var(--mint);left:-8%;top:-2%;transform:rotate(-5deg)}.st.s{background:var(--coral);right:-2%;bottom:2%;transform:rotate(4deg)}.pageart{background:var(--blue);border:3px solid var(--ink);border-radius:14px;box-shadow:6px 6px 0 var(--ink);padding:10px;margin:0 0 30px;overflow:hidden}.pageart svg{display:block;width:100%;max-height:190px}
+.herowrap{background:var(--blue);color:#fff;border-bottom:3px solid var(--ink);overflow:hidden}.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:24px;align-items:center;padding:44px 20px 50px;max-width:1000px;margin:0 auto}.hero h1{margin:0 0 16px;font-size:clamp(36px,6.4vw,64px);background:none;display:block;color:#fff}.hero .lead{color:#dfe3ff;max-width:46ch;margin:0}.hero b.m{background:var(--mark);color:var(--ink);padding:0 8px;display:inline-block;transform:rotate(-1.5deg)}.heroart{position:relative}.heroart svg{width:100%;height:auto;display:block}.stickers{position:absolute;inset:0;pointer-events:none}.st{position:absolute;border:3px solid var(--ink);border-radius:16px;padding:12px 16px;font:800 20px/1.15 var(--f1);color:var(--ink);box-shadow:5px 5px 0 var(--ink)}.st small{display:block;font:600 13px var(--f2);margin-top:4px}.st{font-size:17px;padding:9px 13px}.st.a{background:var(--mint);left:-8%;top:-2%;transform:rotate(-5deg)}.st.s{background:var(--coral);right:-2%;bottom:2%;transform:rotate(4deg)}.pageart{background:var(--blue);border:3px solid var(--ink);border-radius:14px;box-shadow:6px 6px 0 var(--ink);padding:10px;margin:0 0 30px;overflow:hidden}.pageart svg{display:block;width:100%;max-height:190px}.pageart:not(.art){padding:0;background:var(--ink)}.pageart img{display:block;width:100%;height:clamp(150px,26vw,260px);object-fit:cover}.pageart.art{padding:10px}.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:34px 0 6px}.ph{margin:0;border:3px solid var(--ink);border-radius:12px;overflow:hidden;box-shadow:5px 5px 0 var(--ink);background:var(--ink)}.ph img{display:block;width:100%;height:190px;object-fit:cover}.ph.t1{transform:rotate(-1.6deg)}.ph.t2{transform:rotate(1.2deg)}.ph.t3{transform:rotate(-.8deg)}.credit{font-size:12.5px;margin-top:10px}
 .rows{list-style:none;margin:8px 0 0;padding:0;border-top:3px solid var(--ink)}
 .rows li{border-bottom:1px solid var(--rule)}.rows a{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:14px 4px;text-decoration:none}
 .rows a:hover{background:#fff3b0}.rows strong{font:700 19px/1.3 var(--f1)}.rows em{font-style:normal;color:var(--mut);font-size:15px;grid-column:1}
@@ -39,7 +39,7 @@ td,th{border-bottom:1px solid var(--rule);padding:8px 12px;vertical-align:top;te
 .btn:hover{background:var(--coral);color:#fff;transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
 details{border-top:1px solid var(--rule);padding:10px 0}summary{cursor:pointer;font-weight:700}
 footer{border-top:3px solid var(--ink);background:#e6e8ff;margin-top:64px;padding:22px 0 40px;font-size:14px;color:var(--mut)}footer .w{max-width:1000px}
-@media(max-width:640px){.hero{grid-template-columns:1fr;padding:30px 20px 36px}.hero{gap:6px}.cols,.fit{grid-template-columns:1fr}.rows a{grid-template-columns:1fr}.rows .tag{grid-column:1;grid-row:auto;justify-self:start;margin-top:4px}body{font-size:16.5px}}
+@media(max-width:640px){.strip{grid-template-columns:1fr;gap:14px}.ph img{height:150px}.hero{grid-template-columns:1fr;padding:30px 20px 36px}.hero{gap:6px}.cols,.fit{grid-template-columns:1fr}.rows a{grid-template-columns:1fr}.rows .tag{grid-column:1;grid-row:auto;justify-self:start;margin-top:4px}body{font-size:16.5px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}"""
 
 INK="#0e1330"
@@ -59,11 +59,25 @@ def buds(x=0,y=0,k=1,body="#19c39a",rot=0):
 <rect x="108" y="22" width="16" height="52" rx="8" fill="#fff"/><circle cx="116" cy="22" r="22" fill="#fff"/><circle cx="116" cy="22" r="8" fill="none"/></g>"""
 def art_hero():
     return f"""<svg viewBox="0 -30 440 360" role="img" aria-label="Illustration of a smartwatch and a pair of earbuds in a charging case"><circle cx="230" cy="170" r="140" fill="#4a59ff"/><circle cx="360" cy="70" r="34" fill="#ffd60a" stroke="{INK}" stroke-width="4"/>{watch(20,20,1)}{buds(250,120,1.05,rot=6)}</svg>"""
+PHOTOS = {
+ "watch": ("assets/watch-grey.webp", "A smartwatch with a colourful app screen lying on a grey surface", "50% 55%"),
+ "watch2": ("assets/watch-sunset.webp", "A smartwatch on a wrist at sunset showing a time of 18:30", "50% 45%"),
+ "buds": ("assets/earbuds-blue.webp", "Wireless earbuds in an open charging case on top of a phone, on a blue background", "60% 55%"),
+}
+def photo(kind, cls="pageart"):
+    src, alt, pos = PHOTOS[kind]
+    return f'<div class="{cls}"><img src="{src}" alt="{alt}" width="1000" height="260" style="object-position:{pos}" loading="eager" decoding="async"></div>'
 def panel(kind):
-    if kind=="watch": inner=f'<svg viewBox="0 0 520 190" role="img" aria-label="Illustration of smartwatches"><circle cx="260" cy="95" r="92" fill="#4a59ff"/>{watch(130,-18,.74,"#ff5a4d","#fff3b8","#19c39a",-8)}{watch(270,-6,.7,"#19c39a","#ffe27a","#ff5a4d",8)}</svg>'
-    elif kind=="buds": inner=f'<svg viewBox="0 0 520 190" role="img" aria-label="Illustration of earbuds and cases"><circle cx="260" cy="95" r="92" fill="#4a59ff"/>{buds(150,12,.95,"#19c39a",-6)}{buds(300,30,.8,"#ff5a4d",8)}</svg>'
-    else: inner=f'<svg viewBox="0 0 520 190" role="img" aria-label="Illustration of a smartwatch and earbuds"><circle cx="260" cy="95" r="92" fill="#4a59ff"/>{watch(150,-18,.74)}{buds(290,30,.85,rot=6)}</svg>'
-    return f'<div class="pageart">{inner}</div>'
+    if kind in PHOTOS: return photo(kind)
+    inner=f'<svg viewBox="0 0 520 190" role="img" aria-label="Illustration of a smartwatch and earbuds"><circle cx="260" cy="95" r="92" fill="#4a59ff"/>{watch(150,-18,.74)}{buds(290,30,.85,rot=6)}</svg>'
+    return f'<div class="pageart art">{inner}</div>'
+def strip():
+    items = [("watch2","t1"),("buds","t2"),("watch","t3")]
+    out = ""
+    for k,c in items:
+        src, alt, pos = PHOTOS[k]
+        out += f'<figure class="ph {c}"><img src="{src}" alt="{alt}" width="600" height="420" style="object-position:{pos}" loading="lazy" decoding="async"></figure>'
+    return f'<div class="strip">{out}</div>'
 
 def page(path, title, desc, body, jsonld=None, noindex=False, wide=False, hero=""):
     canon = f'<link rel="canonical" href="{URL}/{path}">' if URL else ""
@@ -74,7 +88,7 @@ def page(path, title, desc, body, jsonld=None, noindex=False, wide=False, hero="
 <style>{CSS}</style>{ld}</head><body>
 <header><div class="w"><a class="logo" href="index.html">Gadget<span>Guide</span> India</a><nav><a href="guides.html">Guides</a><a href="about.html">About</a></nav></div></header>{hero}
 <main class="w{" wide" if wide else ""}">{body}</main>
-<footer><div class="w wide">As an Amazon Associate we earn from qualifying purchases. <a href="disclosure.html">Disclosure</a> · <a href="privacy.html">Privacy</a> · <a href="about.html">About</a></div></footer></body></html>"""
+<footer><div class="w wide">As an Amazon Associate we earn from qualifying purchases. <a href="disclosure.html">Disclosure</a> · <a href="privacy.html">Privacy</a> · <a href="about.html">About</a><p class="credit">Photos from Unsplash by Simon Daoudi, Clement Lauwaert and Georgiy Lyamin.</p></div></footer></body></html>"""
     os.makedirs(os.path.dirname(os.path.join(OUT, path)) or OUT, exist_ok=True)
     open(os.path.join(OUT, path), "w", encoding="utf-8").write(h)
 
@@ -140,13 +154,13 @@ def main():
     for g in GUIDES: guide_page(g)
     for r in ROUNDUPS: roundup_page(r)
     ct, cd = compare_page()
-    shutil.copytree("fonts", f"{OUT}/fonts")
+    shutil.copytree("fonts", f"{OUT}/fonts"); shutil.copytree("assets", f"{OUT}/assets")
     def row(href, title, desc, tag): return f'<li><a href="{href}"><strong>{e(title)}</strong><span class="tag t-{tag[0].lower()}">{tag}</span><em>{e(desc)}</em></a></li>'
     picks = row("redmi-watch-5-lite-vs-cmf-watch-pro-2.html", ct, cd, "Compare") + "".join(row(f"{r['slug']}.html", r["title"], r["desc"], "Shortlist") for r in ROUNDUPS)
     guides = "".join(row(f"{g['slug']}.html", g["title"], g["desc"], "Guide") for g in GUIDES)
     hero = f"""<div class="herowrap"><div class="hero"><div><h1>See where reviewers agree, and <b class="m">where they don't.</b></h1><p class="lead">Smartwatches and earbuds for India. We read the published reviews, show you the verdict first, and say who should skip each product.</p></div><div class="heroart">{art_hero()}<div class="stickers" aria-hidden="true"><div class="st a">Reviewers agree<small>safe to trust</small></div><div class="st s">Reviewers split<small>read before you buy</small></div></div></div></div></div>"""
     page("index.html", f"{SITE['name']}: {SITE['tag']}", SITE["tag"],
-         f"""<p class="sec">Shortlists and comparisons</p><ul class="rows">{picks}</ul>
+         f"""{strip()}<p class="sec">Shortlists and comparisons</p><ul class="rows">{picks}</ul>
 <p class="sec">Buying guides</p><ul class="rows">{guides}</ul>{DISC}""", wide=True, hero=hero)
     page("guides.html", "All guides", "Buying guides for smartwatches and earbuds in India.", f'<h1>All pages</h1><p class="sec">Shortlists and comparisons</p><ul class="rows">{picks}</ul><p class="sec">Buying guides</p><ul class="rows">{guides}</ul>')
     page("about.html", "About", "Who runs this site and how we write our guides.",
