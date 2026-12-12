@@ -1,14 +1,41 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>About</title><meta name="description" content="Who runs this site and how we write our guides.">
-<style>:root{--ink:#1b1f24;--mut:#5b6572;--bg:#fafbfc;--card:#fff;--ac:#0b6e4f;--ln:#e3e7ec}
-*{box-sizing:border-box}body{margin:0;font:17px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
-a{color:var(--ac)}header,footer{padding:16px 20px;border-bottom:1px solid var(--ln);background:var(--card)}footer{border-top:1px solid var(--ln);border-bottom:0;color:var(--mut);font-size:14px;margin-top:48px}
-.w{max-width:760px;margin:0 auto;padding:0 20px}header .w{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
-.logo{font-weight:700;text-decoration:none;color:var(--ink);font-size:20px}nav a{margin-left:16px;text-decoration:none;font-size:15px}
-h1{font-size:30px;line-height:1.25;margin:32px 0 8px}h2{font-size:22px;margin:32px 0 6px}.lead{color:var(--mut);font-size:19px}
-.disc{background:#eef7f2;border:1px solid #cfe6da;border-radius:8px;padding:10px 14px;font-size:14px;margin:20px 0}
-.card{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:16px 18px;margin:12px 0}.card a{font-weight:600;text-decoration:none}
-.btn{display:inline-block;background:var(--ac);color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600}table{border-collapse:collapse;width:100%;font-size:15px}td{border-bottom:1px solid var(--ln);padding:6px 8px;vertical-align:top}td:first-child{color:var(--mut);width:34%}.meta{color:var(--mut);font-size:14px}details{margin:8px 0}summary{cursor:pointer;font-weight:600}</style></head><body>
-<header><div class="w"><a class="logo" href="index.html">GadgetGuide India</a><nav><a href="guides.html">Guides</a><a href="about.html">About</a></nav></div></header>
+<style>@font-face{font-family:Bitter;src:url(fonts/bitter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(fonts/dmsans.woff2) format("woff2");font-weight:100 1000;font-display:swap}
+:root{--ink:#10222b;--mut:#4d6169;--paper:#f3f6f5;--sheet:#fff;--mark:#ffe27a;--agree:#1b7f5c;--split:#a85f00;--skip:#a8372f;--rule:#cbd5d2;--f1:Bitter,Georgia,serif;--f2:"DM Sans",system-ui,sans-serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font:17px/1.6 var(--f2);color:var(--ink);background:var(--paper)}
+a{color:var(--ink);text-decoration-color:var(--agree);text-decoration-thickness:2px;text-underline-offset:3px}a:hover{background:var(--mark)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.w{max-width:720px;margin:0 auto;padding:0 20px}.wide{max-width:1000px}
+header{border-bottom:2px solid var(--ink);background:var(--paper)}header .w{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px 18px;padding-top:14px;padding-bottom:14px;max-width:1000px}
+.logo{font:800 22px var(--f1);text-decoration:none;letter-spacing:-.02em}.logo:hover{background:none}.logo span{background:var(--mark);padding:0 5px;margin-left:2px}
+nav a{margin-left:18px;font-weight:600;font-size:15px;text-decoration:none}nav a:hover{background:var(--mark)}
+h1{font:800 clamp(30px,5vw,46px)/1.1 var(--f1);letter-spacing:-.025em;margin:40px 0 14px;text-wrap:balance}
+h2{font:700 24px/1.25 var(--f1);letter-spacing:-.015em;margin:40px 0 8px}
+p{margin:0 0 14px;max-width:68ch}.lead{font-size:19px;color:var(--mut);max-width:60ch}
+.meta{color:var(--mut);font-size:14px}
+.disc{border-left:4px solid var(--rule);padding:2px 0 2px 14px;font-size:14px;color:var(--mut);margin:22px 0}
+.verdict{background:var(--mark);border:2px solid var(--ink);border-radius:2px;padding:16px 20px;margin:26px 0;box-shadow:6px 6px 0 var(--ink)}
+.verdict b{font:800 15px var(--f1);display:block;margin-bottom:4px}
+.hero{padding:30px 0 10px}.hero h1{margin-top:20px;max-width:16ch;font-size:clamp(36px,7vw,64px)}
+.rows{list-style:none;margin:8px 0 0;padding:0;border-top:2px solid var(--ink)}
+.rows li{border-bottom:1px solid var(--rule)}.rows a{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:14px 4px;text-decoration:none}
+.rows a:hover{background:var(--mark)}.rows strong{font:700 19px/1.3 var(--f1)}.rows em{font-style:normal;color:var(--mut);font-size:15px;grid-column:1}
+.rows .tag{grid-column:2;grid-row:1;align-self:start;font-size:13px;font-weight:700;border:1.5px solid var(--ink);padding:1px 8px;border-radius:99px;white-space:nowrap}
+.sec{font:700 14px var(--f2);margin:44px 0 0;color:var(--mut)}
+.pick{margin-top:48px;border-top:2px solid var(--ink)}.pick h2{margin-top:18px}.pick .lab{display:inline-block;background:var(--ink);color:#fff;font-weight:700;font-size:13px;padding:2px 10px;border-radius:99px}
+table{border-collapse:collapse;width:100%;font-size:15px;background:var(--sheet);border:1px solid var(--rule)}
+td,th{border-bottom:1px solid var(--rule);padding:8px 12px;vertical-align:top;text-align:left}td:first-child{color:var(--mut);width:30%;font-weight:600}thead td,th{font-weight:700;background:#e7eeec}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}.col{background:var(--sheet);border:1px solid var(--rule);border-top:5px solid var(--agree);padding:12px 16px}
+.col.split{border-top-color:var(--split)}.col h3{font:800 15px var(--f1);margin:0 0 6px}.col.agree h3{color:var(--agree)}.col.split h3{color:var(--split)}.col p{font-size:15.5px;margin-bottom:8px}
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:16px;font-size:15.5px}.fit p{margin:0}.fit .skip{color:var(--skip)}
+.btn{display:inline-block;background:var(--ink);color:#fff;padding:11px 18px;border-radius:2px;text-decoration:none;font-weight:700;margin:12px 10px 0 0;box-shadow:4px 4px 0 var(--agree)}
+.btn:hover{background:var(--ink);color:var(--mark);transform:translate(-1px,-1px)}
+details{border-top:1px solid var(--rule);padding:10px 0}summary{cursor:pointer;font-weight:700}
+footer{border-top:2px solid var(--ink);margin-top:64px;padding:22px 0 40px;font-size:14px;color:var(--mut)}footer .w{max-width:1000px}
+@media(max-width:640px){.cols,.fit{grid-template-columns:1fr}.rows a{grid-template-columns:1fr}.rows .tag{grid-column:1;grid-row:auto;justify-self:start;margin-top:4px}body{font-size:16.5px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}</style></head><body>
+<header><div class="w"><a class="logo" href="index.html">Gadget<span>Guide</span> India</a><nav><a href="guides.html">Guides</a><a href="about.html">About</a></nav></div></header>
 <main class="w"><h1>About</h1><p>We write buying guides for smartwatches and earbuds in India. Every page opens with a verdict, says who should skip the product, and links to the sources we used.</p><p>We do not type prices by hand. To see the current price, use the button on the Amazon page.</p><p>We earn a commission on some purchases made through our links. This never changes our verdict.</p></main>
-<footer><div class="w">As an Amazon Associate we earn from qualifying purchases. <a href="disclosure.html">Disclosure</a> · <a href="privacy.html">Privacy</a> · <a href="about.html">About</a></div></footer></body></html>
+<footer><div class="w wide">As an Amazon Associate we earn from qualifying purchases. <a href="disclosure.html">Disclosure</a> · <a href="privacy.html">Privacy</a> · <a href="about.html">About</a></div></footer></body></html>
