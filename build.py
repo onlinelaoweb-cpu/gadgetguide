@@ -122,7 +122,7 @@ def roundup_page(r):
 <div class="col split"><h3>Reviewers split</h3><p>{e(p['split'])}</p><p class="meta">Sources: {links(p['split_src'])}</p></div></div>
 <div class="fit"><p><strong>Good for.</strong> {e(p['for'])}</p><p class="skip"><strong>Skip it if.</strong> {e(p['skip'])}</p></div>
 <a class="btn" href="{amz(p['search'])}" rel="sponsored nofollow noopener" target="_blank">Check price on Amazon</a></p></section>"""
-    body = f"""{panel("watch" if "watch" in r["slug"] else "buds")}<h1>{e(r['title'])}</h1><p class="lead">{e(r['intro'])}</p><p class="meta">Last updated {TODAY}</p>{DISC}
+    body = f"""{panel("watch" if ("watch" in r["slug"] or "band" in r["slug"]) else "buds")}<h1>{e(r['title'])}</h1><p class="lead">{e(r['intro'])}</p><p class="meta">Last updated {TODAY}</p>{DISC}
 <div class="verdict"><b>Our verdict</b>{e(r['verdict'])}</div>{out}<h2>How we choose</h2><p>{e(r['how'])}</p>"""
     page(f"{r['slug']}.html", r["title"], r["desc"], body, [{"@context":"https://schema.org","@type":"Article","headline":r["title"],"description":r["desc"],"dateModified":TODAY}])
 

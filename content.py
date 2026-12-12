@@ -207,3 +207,63 @@ ROUNDUPS.append({
   ],
   "how": "We include a pair only when at least two published reviews of the same model exist and we can quote what they say. We link every source so you can read it yourself. Where a reviewer received the product from the maker, we say so. We do not copy prices, because they change daily; use the button to see the current price on Amazon.",
 })
+
+ROUNDUPS.append({
+  "slug": "best-fitness-bands-india",
+  "title": "Best fitness bands in India: a shortlist from published reviews",
+  "desc": "Two fitness bands that keep coming up for first-time buyers in India, what reviewers agree on, where they disagree, and who should skip each.",
+  "intro": "We have not tested these bands ourselves. This page reads published reviews and spec sheets and tells you where they agree and where they split. We list two bands rather than ten, because we only include a band when we can point to real reviews of it. A fitness band is lighter and cheaper than a smartwatch and lasts longer between charges; if you are unsure which you need, read our guide on smartwatch or fitness band first.",
+  "verdict": "Pick the Xiaomi Smart Band 10 if you want the best-reviewed all-rounder with a bright screen and about two to three weeks of battery. Pick the Huawei Band 10 if you prefer the Huawei Health app and are happy with a week or so of battery. Neither has built-in GPS, so if you run without your phone, skip both.",
+  "picks": [
+   {
+    "name": "Xiaomi Smart Band 10",
+    "search": "Xiaomi Smart Band 10",
+    "label": "Best all-rounder for first-time buyers",
+    "specs": [
+     ("Display", "1.72 inch AMOLED"),
+     ("Battery claim", "Up to 21 days in typical use (maker's claim)"),
+    ],
+    "spec_src": ("Xiaomi product page", "https://www.mi.com/ph/product/xiaomi-smart-band-10/"),
+    "agree": "Reviewers call it an accurate and comfortable tracker for the money. Tom's Guide says it tracks workouts accurately and is water-resistant for all types of training. Live Science calls it a superb budget fitness tracker. Gadgets and Wearables praises its heart-rate accuracy during exercise. TechRadar, Android Authority and Gadgets and Wearables all note that it has no built-in GPS and uses your phone for location.",
+    "agree_src": [
+     ("Tom's Guide review", "https://www.tomsguide.com/uk/wellness/fitness-trackers/xiaomi-smart-band-10-review"),
+     ("Live Science review", "https://www.livescience.com/health/exercise/xiaomi-smart-band-10-fitness-tracker-review"),
+     ("Gadgets and Wearables review", "https://gadgetsandwearables.com/2025/06/27/xiaomi-smart-band-10-review/"),
+    ],
+    "split": "Battery and heart-rate fit. Tom's Guide could not reach the advertised 21 days, while Live Science charged it only once in three weeks. Android Authority found that heart-rate accuracy can vary with fit, and that it seemed to falter with the magnetic strap, which fits less tightly.",
+    "split_src": [
+     ("Tom's Guide review", "https://www.tomsguide.com/uk/wellness/fitness-trackers/xiaomi-smart-band-10-review"),
+     ("Live Science review", "https://www.livescience.com/health/exercise/xiaomi-smart-band-10-fitness-tracker-review"),
+     ("Android Authority review", "https://www.androidauthority.com/xiaomi-mi-band-10-review-3571568"),
+    ],
+    "for": "First-time buyers who want a slim, cheap tracker with a bright screen, many workout modes and battery that lasts weeks.",
+    "skip": "Runners who want to leave the phone at home, since there is no built-in GPS, and anyone who wants heart-rate variability data, which Gadgets and Wearables lists as missing.",
+   },
+   {
+    "name": "Huawei Band 10",
+    "search": "Huawei Band 10",
+    "label": "Best for the Huawei Health app",
+    "specs": [
+     ("Display", "1.47 inch AMOLED"),
+     ("Battery claim", "Up to 14 days (maker's claim)"),
+     ("Water rating", "5 ATM"),
+     ("Weight", "28 g"),
+    ],
+    "spec_src": ("Gadgetbyte review spec table", "https://gadgetbytenepal.com/huawei-band-10-review/"),
+    "agree": "91mobiles says its battery should easily last over a week of moderate use, and ABS-CBN calls it a good fit for people just starting on fitness. The 5K Runner's spec sheet lists no onboard GPS, so route and distance tracking depend on a connected phone.",
+    "agree_src": [
+     ("91mobiles review", "https://www.91mobiles.com/hub/huawei-band-10-review/"),
+     ("ABS-CBN review", "https://abs-cbn.com/news/technology/2025/2/24/review-huawei-band-10-is-a-good-fit-for-those-starting-on-fitness-0954"),
+     ("The 5K Runner spec sheet", "https://the5krunner.com/specs/huawei/band-10/"),
+    ],
+    "split": "Battery and some health claims. 91mobiles expects roughly three days with the always-on display turned on, far below the 14 day claim, and notes the charger can easily come off. YugaTech repeats Huawei's claim of 97 percent nap detection accuracy and says it did not try the swim posture feature, so those claims are not independently checked.",
+    "split_src": [
+     ("91mobiles review", "https://www.91mobiles.com/hub/huawei-band-10-review/"),
+     ("YugaTech review", "https://www.yugatech.com/gadget-reviews/huawei-band-10-review/"),
+    ],
+    "for": "Buyers who want a light, simple band, plan to use the Huawei Health app, and can live without always-on display.",
+    "skip": "Anyone who needs built-in GPS, or who wants always-on display plus more than a few days of battery.",
+   },
+  ],
+  "how": "We include a band only when at least two published reviews of the same model exist and we can quote what they say. We link every source so you can read it yourself. We do not copy prices, because they change daily; use the button to see the current price on Amazon.",
+})
