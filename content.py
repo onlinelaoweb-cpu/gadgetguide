@@ -79,8 +79,61 @@ GUIDES = [
 
 # Pages planned but not published until the owner provides real picks. Never published with invented data.
 PLAN = [
- "Best smartwatches under 3000", "Best smartwatches under 5000", "Best earbuds under 1500",
+ "Best smartwatches under 3000", "Best earbuds under 1500",
  "Best earbuds under 3000", "Is a 2000 rupee smartwatch worth buying?",
  "Earbuds with noise cancellation under 5000: do they work?", "Best earbuds for calls",
  "Best smartwatches for women under 5000",
+]
+
+# Roundups: written from published reviews, not our own testing. No prices on the page.
+ROUNDUPS = [
+ {
+  "slug": "best-smartwatches-under-5000",
+  "title": "Best smartwatches under 5000 in India: a shortlist from published reviews",
+  "desc": "Two smartwatches that keep coming up for budget buyers in India, what reviewers agree on, where they disagree, and who should skip each.",
+  "intro": "We have not tested these watches ourselves. This page reads the published reviews and spec sheets for you and tells you where they agree and where they split. We list two watches rather than ten, because we only include a watch when we can point to real reviews of it.",
+  "verdict": "Pick the Redmi Watch 5 Lite if you want the biggest screen and the longest claimed battery. Pick the CMF Watch Pro 2 if you want a smaller round watch with a cleaner design. If GPS accuracy for running matters most to you, read the warning under the CMF watch first.",
+  "picks": [
+   {
+    "name": "Redmi Watch 5 Lite",
+    "search": "Redmi Watch 5 Lite",
+    "label": "Best for screen size and battery",
+    "specs": [
+      ("Display", "1.96 inch AMOLED, 410 by 502 pixels"),
+      ("Battery claim", "Up to 18 days (maker's claim)"),
+      ("GPS", "Built-in, five satellite systems"),
+      ("Water rating", "5 ATM"),
+      ("Calling", "Bluetooth calling with dual-microphone noise reduction"),
+      ("Weight", "29.2 g without strap"),
+    ],
+    "spec_src": ("Xiaomi product page", "https://www.mi.com/np/product/redmi-watch-5-lite/"),
+    "agree": "Reviewers describe a bright always-on AMOLED screen and an onboard GPS. One reviewer notes the watch is light at 29.2 g, which makes it comfortable to wear.",
+    "agree_src": [("AndroidGuys review", "https://androidguys.com/reviews/redmi-watch-5-lite-review/"), ("CGMagazine review", "https://www.cgmagonline.com/review/hardware/redmi-watch-5-lite-smartwatch")],
+    "split": "Independent hands-on testing of this exact model is thin. Many online listicles repeat the 18 day claim, but a buyer who used it for four months wrote that always-on mode gave 7 to 8 days with light to medium use. Expect a week, not 18 days, if you keep the always-on display on.",
+    "split_src": [("Buyer review quoted on Desertcart", "https://www.desertcart.sg/products/659402981-watch-5-lite-1-96-amoled-advanced-in-built-gps")],
+    "for": "Buyers who want a large screen, calling and GPS on a tight budget, and who are fine with a plain square design.",
+    "skip": "Anyone who wants a round watch, or who needs proven GPS accuracy for serious running, since we found no accuracy test of this model.",
+   },
+   {
+    "name": "CMF Watch Pro 2",
+    "search": "CMF Watch Pro 2",
+    "label": "Best for design",
+    "specs": [
+      ("Display", "1.32 inch AMOLED, 466 by 466 pixels, 620 nits peak"),
+      ("Battery claim", "Up to 11 days (maker's claim)"),
+      ("GPS", "Built-in, multi-system"),
+      ("Water rating", "IP68"),
+      ("Connectivity", "Bluetooth 5.3"),
+    ],
+    "spec_src": ("TechRadar review spec box", "https://www.techradar.com/health-fitness/smartwatches/cmf-watch-pro-2-review"),
+    "agree": "TechRadar calls it a brilliant cheap smartwatch with a great design and plenty of features. GSMArena says running and cycling tracking was accurate enough and the software is clean. Business Standard says hands-free calling works well.",
+    "agree_src": [("TechRadar", "https://www.techradar.com/health-fitness/smartwatches/cmf-watch-pro-2-review"), ("GSMArena", "https://m.gsmarena.com/nothing_cmf_watch_pro_2_review-amp-64888.php"), ("Business Standard", "https://business-standard.com/technology/tech-reviews/cmf-watch-pro-2-review-nothis-smartwatch-is-good-but-not-without-flaws-124100700597_1.html")],
+    "split": "GPS is the clear disagreement. Android Authority lists the GPS as extremely unreliable, GSMArena lists a laggy GPS as a con, and FoneArena found it almost accurate against Strava on a phone. Business Standard also says step and sleep tracking can be inconsistent.",
+    "split_src": [("Android Authority", "https://androidauthority.com/cmf-watch-pro-2-review-3473640"), ("FoneArena", "https://www.fonearena.com/blog/428117/cmf-watch-pro-2-review.html")],
+    "for": "Buyers who care about how the watch looks, want a clean app, and use it mostly for notifications, calls and casual walks.",
+    "skip": "Runners who need reliable GPS routes, and anyone who wants advanced health metrics. GSMArena notes it lacks ECG and skin temperature.",
+   },
+  ],
+  "how": "We include a watch only when at least two published reviews of the same model exist and we can quote what they say. We link every source so you can read it yourself. We do not copy prices, because they change daily; use the button to see the current price on Amazon.",
+ },
 ]

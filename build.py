@@ -1,5 +1,5 @@
 import os, html, json, shutil, datetime
-from content import SITE, GUIDES, PLAN
+from content import SITE, GUIDES, PLAN, ROUNDUPS
 URL = os.environ.get("SITE_URL", "").rstrip("/")
 OUT = "out"
 TODAY = datetime.date.today().isoformat()
@@ -13,7 +13,7 @@ a{color:var(--ac)}header,footer{padding:16px 20px;border-bottom:1px solid var(--
 h1{font-size:30px;line-height:1.25;margin:32px 0 8px}h2{font-size:22px;margin:32px 0 6px}.lead{color:var(--mut);font-size:19px}
 .disc{background:#eef7f2;border:1px solid #cfe6da;border-radius:8px;padding:10px 14px;font-size:14px;margin:20px 0}
 .card{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:16px 18px;margin:12px 0}.card a{font-weight:600;text-decoration:none}
-.meta{color:var(--mut);font-size:14px}details{margin:8px 0}summary{cursor:pointer;font-weight:600}"""
+.btn{display:inline-block;background:var(--ac);color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600}table{border-collapse:collapse;width:100%;font-size:15px}td{border-bottom:1px solid var(--ln);padding:6px 8px;vertical-align:top}td:first-child{color:var(--mut);width:34%}.meta{color:var(--mut);font-size:14px}details{margin:8px 0}summary{cursor:pointer;font-weight:600}"""
 
 def page(path, title, desc, body, jsonld=None, noindex=False):
     canon = f'<link rel="canonical" href="{URL}/{path}">' if URL else ""
@@ -38,10 +38,35 @@ def guide_page(g):
           {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in g["faq"]]}]
     page(f"{g['slug']}.html", g["title"], g["desc"], body, ld)
 
+
+def amz(q):
+    t = f"&tag={SITE['amazon_tag']}" if SITE["amazon_tag"] else ""
+    import urllib.parse
+    return "https://www.amazon.in/s?k=" + urllib.parse.quote_plus(q) + t
+
+def links(src):
+    return ", ".join(f'<a href="{u}" rel="nofollow noopener">{e(n)}</a>' for n, u in src)
+
+def roundup_page(r):
+    out = ""
+    for i, p in enumerate(r["picks"], 1):
+        rows = "".join(f"<tr><td>{e(a)}</td><td>{e(b)}</td></tr>" for a, b in p["specs"])
+        sn, su = p["spec_src"]
+        out += f"""<h2>{i}. {e(p['name'])}: {e(p['label'])}</h2>
+<table><tbody>{rows}</tbody></table><p class="meta">Specs from <a href="{su}" rel="nofollow noopener">{e(sn)}</a>.</p>
+<p><strong>What reviewers agree on.</strong> {e(p['agree'])} <span class="meta">Sources: {links(p['agree_src'])}.</span></p>
+<p><strong>Where they disagree.</strong> {e(p['split'])} <span class="meta">Sources: {links(p['split_src'])}.</span></p>
+<p><strong>Good for:</strong> {e(p['for'])}</p><p><strong>Skip it if:</strong> {e(p['skip'])}</p>
+<p><a class="btn" href="{amz(p['search'])}" rel="sponsored nofollow noopener" target="_blank">Check price on Amazon</a></p>"""
+    body = f"""<h1>{e(r['title'])}</h1><p class="lead">{e(r['intro'])}</p><p class="meta">Last updated {TODAY}</p>{DISC}
+<div class="card"><strong>Our verdict.</strong> {e(r['verdict'])}</div>{out}<h2>How we choose</h2><p>{e(r['how'])}</p>"""
+    page(f"{r['slug']}.html", r["title"], r["desc"], body, [{"@context":"https://schema.org","@type":"Article","headline":r["title"],"description":r["desc"],"dateModified":TODAY}])
+
 def main():
     shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT)
     for g in GUIDES: guide_page(g)
-    cards = "".join(f'<div class="card"><a href="{g["slug"]}.html">{e(g["title"])}</a><div class="meta">{e(g["desc"])}</div></div>' for g in GUIDES)
+    for r in ROUNDUPS: roundup_page(r)
+    cards = "".join(f'<div class="card"><a href="{r["slug"]}.html">{e(r["title"])}</a><div class="meta">{e(r["desc"])}</div></div>' for r in ROUNDUPS) + "".join(f'<div class="card"><a href="{g["slug"]}.html">{e(g["title"])}</a><div class="meta">{e(g["desc"])}</div></div>' for g in GUIDES)
     page("index.html", f"{SITE['name']}: {SITE['tag']}", SITE["tag"],
          f"<h1>{e(SITE['tag'])}</h1><p class=\"lead\">Plain-language guides for choosing smartwatches and earbuds in India. Each page gives a clear verdict and tells you who should skip the product.</p>{DISC}<h2>Start here</h2>{cards}")
     page("guides.html", "All guides", "Buying guides for smartwatches and earbuds in India.", f"<h1>All guides</h1>{cards}")
