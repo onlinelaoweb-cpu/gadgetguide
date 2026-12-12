@@ -85,6 +85,27 @@ PLAN = [
  "Best smartwatches for women under 5000",
 ]
 
+GUIDES.append({
+  "slug": "how-to-choose-a-power-bank",
+  "title": "How to choose a power bank: capacity, speed and safety checks",
+  "desc": "What mAh really means, how much charge you actually get, which fast charging label to look for, and the safety checks before you buy.",
+  "intro": "Two power banks with the same big number on the box can feel very different in daily use. Check these seven things before you buy, in this order.",
+  "sections": [
+   ("1. Capacity: look at Wh, not only mAh", "mAh is only half the story, because it depends on voltage. Watt-hours (Wh) tell you the real energy. For example, Xiaomi's own spec sheet for its 4i lists a 10,000 mAh cell as 37 Wh at 3.7 V. If a listing gives only mAh, multiply by 3.7 and divide by 1000 to compare."),
+   ("2. Expect to use about two thirds of it", "Part of the energy is lost as heat while the power bank charges your phone. A common rule of thumb is that you get roughly 60 to 70 percent of the stated capacity into your devices. A 10,000 mAh pack therefore gives most phones one to two full charges, not three."),
+   ("3. Charging speed and the label that matters", "Look for Power Delivery (PD) on a USB-C port. PD works with most new phones and many laptops. Quick Charge (QC) is common on USB-A ports. The number to read is the output of the single port you will use, such as 22.5 W. A fast power bank does nothing without a cable that can carry the same wattage."),
+   ("4. What happens when you use two ports", "Many power banks split the output when two devices are plugged in. Digit's review of the Spigen ArcPack notes, for example, that multi-port output is capped at 15 W when charging more than one device. Check the listing for the number with all ports in use."),
+   ("5. Safety marks and protection", "Buy only a power bank that lists safety protections such as overcharge, short-circuit and overheat protection, and that shows a BIS certification on the listing or the box. Stop using any pack that swells, gets very hot or has a damaged case."),
+   ("6. Size, weight and ports", "A 10,000 mAh pack usually weighs around 200 to 280 g. A built-in cable is handy but is the part that most often fails, so a pack with a separate USB-C port is easier to repair. Match the ports to your devices."),
+   ("7. Flying with a power bank", "Power banks go in your cabin bag, not your checked bag. Most airlines allow up to 100 Wh without special approval, which is why the Wh number matters. Keep the printed rating visible."),
+  ],
+  "faq": [
+   ("Is 10,000 mAh or 20,000 mAh better?", "10,000 mAh is lighter and enough for one to two phone charges. 20,000 mAh suits trips, tablets and long days, but is heavier and slower to recharge."),
+   ("Can I charge a laptop with a phone power bank?", "Only if it has a USB-C port with Power Delivery and enough watts for your laptop. Check the laptop charger's wattage and compare it with the power bank's output."),
+   ("Why does my power bank charge my phone slowly?", "The most common causes are a cable that does not support fast charging, a phone that does not support the power bank's fast charging type, or using several ports at once."),
+  ],
+})
+
 # Roundups: written from published reviews, not our own testing. No prices on the page.
 ROUNDUPS = [
  {
