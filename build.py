@@ -23,7 +23,7 @@ p{margin:0 0 14px;max-width:68ch}.lead{font-size:19px;color:var(--mut);max-width
 .disc{border-left:4px solid var(--rule);padding:2px 0 2px 14px;font-size:14px;color:var(--mut);margin:22px 0}
 .verdict{background:var(--mark);border:2px solid var(--ink);border-radius:2px;padding:16px 20px;margin:26px 0;box-shadow:6px 6px 0 var(--blue)}
 .verdict b{font:800 15px var(--f1);display:block;margin-bottom:4px}
-.herowrap{background:var(--blue);color:#fff;border-bottom:3px solid var(--ink);overflow:hidden}.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:24px;align-items:center;padding:44px 20px 50px;max-width:1000px;margin:0 auto}.hero h1{margin:0 0 16px;font-size:clamp(36px,6.4vw,64px);background:none;display:block;color:#fff}.hero .lead{color:#dfe3ff;max-width:46ch;margin:0}.hero b.m{background:var(--mark);color:var(--ink);padding:0 8px;display:inline-block;transform:rotate(-1.5deg)}.stickers{position:relative;height:210px}.st{position:absolute;border:3px solid var(--ink);border-radius:16px;padding:12px 16px;font:800 20px/1.15 var(--f1);color:var(--ink);box-shadow:5px 5px 0 var(--ink)}.st small{display:block;font:600 13px var(--f2);margin-top:4px}.st.a{background:var(--mint);left:6%;top:4px;transform:rotate(-5deg)}.st.s{background:var(--coral);right:0;bottom:6px;transform:rotate(4deg)}
+.herowrap{background:var(--blue);color:#fff;border-bottom:3px solid var(--ink);overflow:hidden}.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:24px;align-items:center;padding:44px 20px 50px;max-width:1000px;margin:0 auto}.hero h1{margin:0 0 16px;font-size:clamp(36px,6.4vw,64px);background:none;display:block;color:#fff}.hero .lead{color:#dfe3ff;max-width:46ch;margin:0}.hero b.m{background:var(--mark);color:var(--ink);padding:0 8px;display:inline-block;transform:rotate(-1.5deg)}.heroart{position:relative}.heroart svg{width:100%;height:auto;display:block}.stickers{position:absolute;inset:0;pointer-events:none}.st{position:absolute;border:3px solid var(--ink);border-radius:16px;padding:12px 16px;font:800 20px/1.15 var(--f1);color:var(--ink);box-shadow:5px 5px 0 var(--ink)}.st small{display:block;font:600 13px var(--f2);margin-top:4px}.st{font-size:17px;padding:9px 13px}.st.a{background:var(--mint);left:-8%;top:-2%;transform:rotate(-5deg)}.st.s{background:var(--coral);right:-2%;bottom:2%;transform:rotate(4deg)}.pageart{background:var(--blue);border:3px solid var(--ink);border-radius:14px;box-shadow:6px 6px 0 var(--ink);padding:10px;margin:0 0 30px;overflow:hidden}.pageart svg{display:block;width:100%;max-height:190px}
 .rows{list-style:none;margin:8px 0 0;padding:0;border-top:3px solid var(--ink)}
 .rows li{border-bottom:1px solid var(--rule)}.rows a{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:14px 4px;text-decoration:none}
 .rows a:hover{background:#fff3b0}.rows strong{font:700 19px/1.3 var(--f1)}.rows em{font-style:normal;color:var(--mut);font-size:15px;grid-column:1}
@@ -39,8 +39,31 @@ td,th{border-bottom:1px solid var(--rule);padding:8px 12px;vertical-align:top;te
 .btn:hover{background:var(--coral);color:#fff;transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
 details{border-top:1px solid var(--rule);padding:10px 0}summary{cursor:pointer;font-weight:700}
 footer{border-top:3px solid var(--ink);background:#e6e8ff;margin-top:64px;padding:22px 0 40px;font-size:14px;color:var(--mut)}footer .w{max-width:1000px}
-@media(max-width:640px){.hero{grid-template-columns:1fr;padding:30px 20px 36px}.stickers{height:130px}.cols,.fit{grid-template-columns:1fr}.rows a{grid-template-columns:1fr}.rows .tag{grid-column:1;grid-row:auto;justify-self:start;margin-top:4px}body{font-size:16.5px}}
+@media(max-width:640px){.hero{grid-template-columns:1fr;padding:30px 20px 36px}.hero{gap:6px}.cols,.fit{grid-template-columns:1fr}.rows a{grid-template-columns:1fr}.rows .tag{grid-column:1;grid-row:auto;justify-self:start;margin-top:4px}body{font-size:16.5px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}"""
+
+INK="#0e1330"
+def watch(x=0,y=0,k=1,strap="#ff5a4d",face="#fff3b8",ring="#19c39a",rot=0):
+    return f"""<g transform="translate({x} {y}) rotate({rot} 100 135) scale({k})" stroke="{INK}" stroke-width="4" stroke-linejoin="round">
+<rect x="62" y="0" width="76" height="62" rx="14" fill="{strap}"/><rect x="62" y="208" width="76" height="70" rx="14" fill="{strap}"/>
+<rect x="170" y="96" width="12" height="32" rx="5" fill="{ring}"/>
+<rect x="30" y="46" width="140" height="172" rx="38" fill="{INK}"/><rect x="42" y="58" width="116" height="148" rx="28" fill="{face}"/>
+<text x="100" y="112" text-anchor="middle" font-family="Bitter,Georgia,serif" font-weight="800" font-size="34" fill="{INK}" stroke="none">10:09</text>
+<circle cx="100" cy="158" r="22" fill="none" stroke="#fff" stroke-width="9"/><path d="M100 136 a22 22 0 1 1 -21 29" fill="none" stroke="{ring}" stroke-width="9" stroke-linecap="round"/>
+<circle cx="100" cy="158" r="5" fill="{INK}" stroke="none"/></g>"""
+def buds(x=0,y=0,k=1,body="#19c39a",rot=0):
+    return f"""<g transform="translate({x} {y}) rotate({rot} 80 100) scale({k})" stroke="{INK}" stroke-width="4" stroke-linejoin="round">
+<rect x="0" y="62" width="160" height="116" rx="40" fill="{body}"/><path d="M6 100 H154" stroke-width="3" fill="none"/>
+<circle cx="80" cy="140" r="9" fill="#ffd60a"/>
+<rect x="36" y="22" width="16" height="52" rx="8" fill="#fff"/><circle cx="44" cy="22" r="22" fill="#fff"/><circle cx="44" cy="22" r="8" fill="none"/>
+<rect x="108" y="22" width="16" height="52" rx="8" fill="#fff"/><circle cx="116" cy="22" r="22" fill="#fff"/><circle cx="116" cy="22" r="8" fill="none"/></g>"""
+def art_hero():
+    return f"""<svg viewBox="0 -30 440 360" role="img" aria-label="Illustration of a smartwatch and a pair of earbuds in a charging case"><circle cx="230" cy="170" r="140" fill="#4a59ff"/><circle cx="360" cy="70" r="34" fill="#ffd60a" stroke="{INK}" stroke-width="4"/>{watch(20,20,1)}{buds(250,120,1.05,rot=6)}</svg>"""
+def panel(kind):
+    if kind=="watch": inner=f'<svg viewBox="0 0 520 190" role="img" aria-label="Illustration of smartwatches"><circle cx="260" cy="95" r="92" fill="#4a59ff"/>{watch(130,-18,.74,"#ff5a4d","#fff3b8","#19c39a",-8)}{watch(270,-6,.7,"#19c39a","#ffe27a","#ff5a4d",8)}</svg>'
+    elif kind=="buds": inner=f'<svg viewBox="0 0 520 190" role="img" aria-label="Illustration of earbuds and cases"><circle cx="260" cy="95" r="92" fill="#4a59ff"/>{buds(150,12,.95,"#19c39a",-6)}{buds(300,30,.8,"#ff5a4d",8)}</svg>'
+    else: inner=f'<svg viewBox="0 0 520 190" role="img" aria-label="Illustration of a smartwatch and earbuds"><circle cx="260" cy="95" r="92" fill="#4a59ff"/>{watch(150,-18,.74)}{buds(290,30,.85,rot=6)}</svg>'
+    return f'<div class="pageart">{inner}</div>'
 
 def page(path, title, desc, body, jsonld=None, noindex=False, wide=False, hero=""):
     canon = f'<link rel="canonical" href="{URL}/{path}">' if URL else ""
@@ -60,7 +83,7 @@ DISC = '<p class="disc">Some links on this site are affiliate links. If you buy 
 def guide_page(g):
     secs = "".join(f"<h2>{e(h)}</h2><p>{e(t)}</p>" for h, t in g["sections"])
     faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in g["faq"])
-    body = f"""<h1>{e(g['title'])}</h1><p class="lead">{e(g['intro'])}</p><p class="meta">Last updated {TODAY}</p>{DISC}{secs}<h2>Questions</h2>{faq}"""
+    body = f"""{panel("watch" if "watch" in g["slug"] else ("buds" if "neckband" in g["slug"] else "both"))}<h1>{e(g['title'])}</h1><p class="lead">{e(g['intro'])}</p><p class="meta">Last updated {TODAY}</p>{DISC}{secs}<h2>Questions</h2>{faq}"""
     ld = [{"@context":"https://schema.org","@type":"Article","headline":g["title"],"description":g["desc"],"dateModified":TODAY},
           {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in g["faq"]]}]
     page(f"{g['slug']}.html", g["title"], g["desc"], body, ld)
@@ -85,7 +108,7 @@ def roundup_page(r):
 <div class="col split"><h3>Reviewers split</h3><p>{e(p['split'])}</p><p class="meta">Sources: {links(p['split_src'])}</p></div></div>
 <div class="fit"><p><strong>Good for.</strong> {e(p['for'])}</p><p class="skip"><strong>Skip it if.</strong> {e(p['skip'])}</p></div>
 <a class="btn" href="{amz(p['search'])}" rel="sponsored nofollow noopener" target="_blank">Check price on Amazon</a></p></section>"""
-    body = f"""<h1>{e(r['title'])}</h1><p class="lead">{e(r['intro'])}</p><p class="meta">Last updated {TODAY}</p>{DISC}
+    body = f"""{panel("watch" if "watch" in r["slug"] else "buds")}<h1>{e(r['title'])}</h1><p class="lead">{e(r['intro'])}</p><p class="meta">Last updated {TODAY}</p>{DISC}
 <div class="verdict"><b>Our verdict</b>{e(r['verdict'])}</div>{out}<h2>How we choose</h2><p>{e(r['how'])}</p>"""
     page(f"{r['slug']}.html", r["title"], r["desc"], body, [{"@context":"https://schema.org","@type":"Article","headline":r["title"],"description":r["desc"],"dateModified":TODAY}])
 
@@ -102,7 +125,7 @@ def compare_page():
             ("Calling", "Bluetooth calling with dual-microphone noise reduction", "Bluetooth calling, reported to work well for hands-free calls"),
             ("Weight", "29.2 g without strap", "Not stated in the sources we used")]
     tb = "".join(f"<tr><td>{e(x)}</td><td>{e(y)}</td><td>{e(z)}</td></tr>" for x, y, z in rows)
-    body = f"""<h1>{e(title)}</h1><p class="lead">Both are budget watches with GPS and calling. They differ in screen, shape and how much reviewers trust the GPS.</p><p class="meta">Last updated {TODAY}. Based on published reviews, not our own testing.</p>{DISC}
+    body = f"""{panel("watch")}<h1>{e(title)}</h1><p class="lead">Both are budget watches with GPS and calling. They differ in screen, shape and how much reviewers trust the GPS.</p><p class="meta">Last updated {TODAY}. Based on published reviews, not our own testing.</p>{DISC}
 <div class="verdict"><b>Short answer</b> Buy the Redmi Watch 5 Lite for the bigger screen and longer claimed battery. Buy the CMF Watch Pro 2 for the round design. If you run with GPS, neither has a proven accuracy record in the reviews we found.</div>
 <h2>Side by side</h2><table><thead><tr><td></td><td><strong>{e(a['name'])}</strong></td><td><strong>{e(b['name'])}</strong></td></tr></thead><tbody>{tb}</tbody></table>
 <h2>Choose {e(a['name'])} if</h2><p>{e(a['for'])}</p><h2>Choose {e(b['name'])} if</h2><p>{e(b['for'])}</p>
@@ -121,7 +144,7 @@ def main():
     def row(href, title, desc, tag): return f'<li><a href="{href}"><strong>{e(title)}</strong><span class="tag t-{tag[0].lower()}">{tag}</span><em>{e(desc)}</em></a></li>'
     picks = row("redmi-watch-5-lite-vs-cmf-watch-pro-2.html", ct, cd, "Compare") + "".join(row(f"{r['slug']}.html", r["title"], r["desc"], "Shortlist") for r in ROUNDUPS)
     guides = "".join(row(f"{g['slug']}.html", g["title"], g["desc"], "Guide") for g in GUIDES)
-    hero = """<div class="herowrap"><div class="hero"><div><h1>See where reviewers agree, and <b class="m">where they don't.</b></h1><p class="lead">Smartwatches and earbuds for India. We read the published reviews, show you the verdict first, and say who should skip each product.</p></div><div class="stickers" aria-hidden="true"><div class="st a">Reviewers agree<small>safe to trust</small></div><div class="st s">Reviewers split<small>read before you buy</small></div></div></div></div>"""
+    hero = f"""<div class="herowrap"><div class="hero"><div><h1>See where reviewers agree, and <b class="m">where they don't.</b></h1><p class="lead">Smartwatches and earbuds for India. We read the published reviews, show you the verdict first, and say who should skip each product.</p></div><div class="heroart">{art_hero()}<div class="stickers" aria-hidden="true"><div class="st a">Reviewers agree<small>safe to trust</small></div><div class="st s">Reviewers split<small>read before you buy</small></div></div></div></div></div>"""
     page("index.html", f"{SITE['name']}: {SITE['tag']}", SITE["tag"],
          f"""<p class="sec">Shortlists and comparisons</p><ul class="rows">{picks}</ul>
 <p class="sec">Buying guides</p><ul class="rows">{guides}</ul>{DISC}""", wide=True, hero=hero)
