@@ -62,11 +62,35 @@ def roundup_page(r):
 <div class="card"><strong>Our verdict.</strong> {e(r['verdict'])}</div>{out}<h2>How we choose</h2><p>{e(r['how'])}</p>"""
     page(f"{r['slug']}.html", r["title"], r["desc"], body, [{"@context":"https://schema.org","@type":"Article","headline":r["title"],"description":r["desc"],"dateModified":TODAY}])
 
+def compare_page():
+    r = next(x for x in ROUNDUPS if x["slug"] == "best-smartwatches-under-5000")
+    a, b = r["picks"][0], r["picks"][1]
+    title = f"{a['name']} vs {b['name']}: which should you buy?"
+    desc = "A side-by-side look at two budget smartwatches in India, based on published reviews and spec sheets."
+    rows = [("Display", "1.96 inch AMOLED, 410 by 502", "1.32 inch AMOLED, 466 by 466, 620 nits peak"),
+            ("Shape", "Rectangular", "Round"),
+            ("Battery claim", "Up to 18 days (maker). A buyer reported 7 to 8 days with always-on display", "Up to 11 days (maker)"),
+            ("GPS", "Built-in, five systems. No independent accuracy test found", "Built-in, but reviewers disagree on accuracy"),
+            ("Water rating", "5 ATM", "IP68"),
+            ("Calling", "Bluetooth calling with dual-microphone noise reduction", "Bluetooth calling, reported to work well for hands-free calls"),
+            ("Weight", "29.2 g without strap", "Not stated in the sources we used")]
+    tb = "".join(f"<tr><td>{e(x)}</td><td>{e(y)}</td><td>{e(z)}</td></tr>" for x, y, z in rows)
+    body = f"""<h1>{e(title)}</h1><p class="lead">Both are budget watches with GPS and calling. They differ in screen, shape and how much reviewers trust the GPS.</p><p class="meta">Last updated {TODAY}. Based on published reviews, not our own testing.</p>{DISC}
+<div class="card"><strong>Short answer.</strong> Buy the Redmi Watch 5 Lite for the bigger screen and longer claimed battery. Buy the CMF Watch Pro 2 for the round design. If you run with GPS, neither has a proven accuracy record in the reviews we found.</div>
+<h2>Side by side</h2><table><thead><tr><td></td><td><strong>{e(a['name'])}</strong></td><td><strong>{e(b['name'])}</strong></td></tr></thead><tbody>{tb}</tbody></table>
+<h2>Choose {e(a['name'])} if</h2><p>{e(a['for'])}</p><h2>Choose {e(b['name'])} if</h2><p>{e(b['for'])}</p>
+<h2>Skip either if</h2><p><strong>{e(a['name'])}:</strong> {e(a['skip'])}</p><p><strong>{e(b['name'])}:</strong> {e(b['skip'])}</p>
+<p>Full sources for every claim are on the <a href="{r['slug']}.html">shortlist page</a>.</p>
+<p><a class="btn" href="{amz(a['search'])}" rel="sponsored nofollow noopener" target="_blank">Check {e(a['name'])} on Amazon</a> &nbsp; <a class="btn" href="{amz(b['search'])}" rel="sponsored nofollow noopener" target="_blank">Check {e(b['name'])} on Amazon</a></p>"""
+    page("redmi-watch-5-lite-vs-cmf-watch-pro-2.html", title, desc, body, [{"@context":"https://schema.org","@type":"Article","headline":title,"description":desc,"dateModified":TODAY}])
+    return title, desc
+
 def main():
     shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT)
     for g in GUIDES: guide_page(g)
     for r in ROUNDUPS: roundup_page(r)
-    cards = "".join(f'<div class="card"><a href="{r["slug"]}.html">{e(r["title"])}</a><div class="meta">{e(r["desc"])}</div></div>' for r in ROUNDUPS) + "".join(f'<div class="card"><a href="{g["slug"]}.html">{e(g["title"])}</a><div class="meta">{e(g["desc"])}</div></div>' for g in GUIDES)
+    ct, cd = compare_page()
+    cards = f'<div class="card"><a href="redmi-watch-5-lite-vs-cmf-watch-pro-2.html">{e(ct)}</a><div class="meta">{e(cd)}</div></div>' + "".join(f'<div class="card"><a href="{r["slug"]}.html">{e(r["title"])}</a><div class="meta">{e(r["desc"])}</div></div>' for r in ROUNDUPS) + "".join(f'<div class="card"><a href="{g["slug"]}.html">{e(g["title"])}</a><div class="meta">{e(g["desc"])}</div></div>' for g in GUIDES)
     page("index.html", f"{SITE['name']}: {SITE['tag']}", SITE["tag"],
          f"<h1>{e(SITE['tag'])}</h1><p class=\"lead\">Plain-language guides for choosing smartwatches and earbuds in India. Each page gives a clear verdict and tells you who should skip the product.</p>{DISC}<h2>Start here</h2>{cards}")
     page("guides.html", "All guides", "Buying guides for smartwatches and earbuds in India.", f"<h1>All guides</h1>{cards}")
