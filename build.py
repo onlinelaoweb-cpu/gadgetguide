@@ -67,7 +67,14 @@ PHOTOS = {
 def photo(kind, cls="pageart"):
     src, alt, pos = PHOTOS[kind]
     return f'<div class="{cls}"><img src="{src}" alt="{alt}" width="1000" height="260" style="object-position:{pos}" loading="eager" decoding="async"></div>'
+def speaker(x,y,s=1.0):
+    return (f'<g transform="translate({x},{y}) scale({s})"><rect x="0" y="20" width="150" height="110" rx="34" fill="#0e1330"/>'
+            '<circle cx="75" cy="75" r="36" fill="#2a3bff" stroke="#ffd60a" stroke-width="5"/><circle cx="75" cy="75" r="14" fill="#0e1330"/>'
+            '<rect x="56" y="104" width="38" height="6" rx="3" fill="#ff5a4d"/><path d="M104 20 q22 -34 46 -8" fill="none" stroke="#19c39a" stroke-width="6" stroke-linecap="round"/></g>')
 def panel(kind):
+    if kind=="speaker":
+        inner=f'<svg viewBox="0 0 520 190" role="img" aria-label="Illustration of two small Bluetooth speakers"><circle cx="260" cy="95" r="92" fill="#4a59ff"/>{speaker(130,20,.95)}{speaker(250,48,.75)}</svg>'
+        return f'<div class="pageart art">{inner}</div>'
     if kind in PHOTOS: return photo(kind)
     inner=f'<svg viewBox="0 0 520 190" role="img" aria-label="Illustration of a smartwatch and earbuds"><circle cx="260" cy="95" r="92" fill="#4a59ff"/>{watch(150,-18,.74)}{buds(290,30,.85,rot=6)}</svg>'
     return f'<div class="pageart art">{inner}</div>'
@@ -122,7 +129,7 @@ def roundup_page(r):
 <div class="col split"><h3>Reviewers split</h3><p>{e(p['split'])}</p><p class="meta">Sources: {links(p['split_src'])}</p></div></div>
 <div class="fit"><p><strong>Good for.</strong> {e(p['for'])}</p><p class="skip"><strong>Skip it if.</strong> {e(p['skip'])}</p></div>
 <a class="btn" href="{amz(p['search'])}" rel="sponsored nofollow noopener" target="_blank">Check price on Amazon</a></p></section>"""
-    body = f"""{panel("watch" if ("watch" in r["slug"] or "band" in r["slug"]) else "buds")}<h1>{e(r['title'])}</h1><p class="lead">{e(r['intro'])}</p><p class="meta">Last updated {TODAY}</p>{DISC}
+    body = f"""{panel("speaker" if "speaker" in r["slug"] else ("watch" if ("watch" in r["slug"] or "band" in r["slug"]) else "buds"))}<h1>{e(r['title'])}</h1><p class="lead">{e(r['intro'])}</p><p class="meta">Last updated {TODAY}</p>{DISC}
 <div class="verdict"><b>Our verdict</b>{e(r['verdict'])}</div>{out}<h2>How we choose</h2><p>{e(r['how'])}</p>"""
     page(f"{r['slug']}.html", r["title"], r["desc"], body, [{"@context":"https://schema.org","@type":"Article","headline":r["title"],"description":r["desc"],"dateModified":TODAY}])
 

@@ -267,3 +267,60 @@ ROUNDUPS.append({
   ],
   "how": "We include a band only when at least two published reviews of the same model exist and we can quote what they say. We link every source so you can read it yourself. We do not copy prices, because they change daily; use the button to see the current price on Amazon.",
 })
+
+ROUNDUPS.append({
+  "slug": "best-small-bluetooth-speakers-india",
+  "title": "Best small Bluetooth speakers in India: a shortlist from published reviews",
+  "desc": "Two pocket-size Bluetooth speakers that keep coming up for budget buyers, what reviewers agree on, where they disagree, and who should skip each.",
+  "intro": "We have not tested these speakers ourselves. This page reads published reviews and tells you where they agree and where they split. Most of the reviews we found come from US and UK sites, so read them for how the speakers sound and last, and use the Amazon button to check the Indian listing and price. We list two speakers rather than ten, because we only include a speaker when we can point to real reviews of it.",
+  "verdict": "Pick the Sony SRS-XB100 if you want the longer battery and the better sound in TechRadar's side-by-side test. Pick the JBL Go 4 if you want JBL's app and its ability to pair with other JBL speakers, and accept that several labs rate its sound poorly. Neither is loud enough for a party.",
+  "picks": [
+   {
+    "name": "Sony SRS-XB100",
+    "search": "Sony SRS-XB100 Bluetooth speaker",
+    "label": "Best for battery and everyday sound",
+    "specs": [
+     ("Battery rating", "16 hours (maker's rating)"),
+    ],
+    "spec_src": ("Tom's Guide review", "https://www.tomsguide.com/reviews/sony-srs-xb100-bluetooth-speaker"),
+    "agree": "Reviewers like its size and toughness. Tom's Guide says it packs a surprising punch for a low-cost speaker, and RTINGS notes an IP67 dust and water rating and the option to pair a second unit for stereo. In TechRadar's comparison of the Sony XB100 and the JBL Go 4, the Sony came out on top thanks to its sound quality.",
+    "agree_src": [
+     ("Tom's Guide review", "https://www.tomsguide.com/reviews/sony-srs-xb100-bluetooth-speaker"),
+     ("RTINGS review", "https://rtings.com/speaker/reviews/sony/srs-xb100"),
+     ("TechRadar review", "https://techradar.com/audio/hi-fi/wireless-bluetooth-speakers/sony-srs-xb100-review"),
+    ],
+    "split": "How good the sound is. TechRadar says the bass is effective but can overpower some tracks and the highs are lacking, and it wanted more EQ options. RTINGS says the sound is limited by the small design. Gadget Review adds that the sound shifts with how you place the speaker and that the volume is too low for outdoor gatherings.",
+    "split_src": [
+     ("TechRadar review", "https://techradar.com/audio/hi-fi/wireless-bluetooth-speakers/sony-srs-xb100-review"),
+     ("RTINGS review", "https://rtings.com/speaker/reviews/sony/srs-xb100"),
+     ("Gadget Review", "https://www.gadgetreview.com/sony-srs-xb100"),
+    ],
+    "for": "Buyers who want a small, tough speaker for a desk, a bag or the bathroom, with a battery that lasts a long day.",
+    "skip": "Anyone who wants loud music for a room full of people, or who wants EQ controls.",
+   },
+   {
+    "name": "JBL Go 4",
+    "search": "JBL Go 4 Bluetooth speaker",
+    "label": "Best for the JBL app and pairing",
+    "specs": [
+     ("Battery rating", "7 hours (stated)"),
+    ],
+    "spec_src": ("TechRadar review", "https://www.techradar.com/audio/wireless-bluetooth-speakers/jbl-go-4-review"),
+    "agree": "Reviewers like how rugged and portable it is. What Hi-Fi? says it serves up a forward, cohesive sound in an affordable, rugged package. Tom's Guide found the sound stayed distortion free even with the volume turned up, and liked the free app, which has EQ settings and lets you link multiple speakers. TechRadar says that if you want a conveniently sized, reliably designed budget speaker, you will not be disappointed.",
+    "agree_src": [
+     ("What Hi-Fi? review", "https://www.whathifi.com/reviews/jbl-go-4"),
+     ("Tom's Guide review", "https://www.tomsguide.com/audio/bluetooth-speakers/jbl-go-4-review"),
+     ("TechRadar review", "https://www.techradar.com/audio/wireless-bluetooth-speakers/jbl-go-4-review"),
+    ],
+    "split": "Sound quality. TechGearLab calls it pretty poor, compressed and lacking clarity, and ranks it 12th of 15 speakers it tested. RTINGS says it is sub-par for listening to music. SoundGuys, whose review unit was supplied by JBL, says the Playtime Boost battery mode drastically decreases sound quality, and TechGearLab says the same mode makes it sound dull and compressed.",
+    "split_src": [
+     ("TechGearLab review", "https://www.techgearlab.com/reviews/audio/bluetooth-speaker/jbl-go-4"),
+     ("RTINGS review", "https://www.rtings.com/speaker/reviews/jbl/go-4"),
+     ("SoundGuys review", "https://www.soundguys.com/product/jbl-go-4/"),
+    ],
+    "for": "Buyers who want the app, EQ options and the ability to link it with other JBL speakers, and mostly play background music.",
+    "skip": "Anyone who cares about sound quality or wants a battery that lasts more than an evening.",
+   },
+  ],
+  "how": "We include a speaker only when at least two published reviews of the same model exist and we can quote what they say. We link every source so you can read it yourself, and we say when a reviewer got the unit from the maker. We do not copy prices, because they change daily; use the button to see the current price on Amazon.",
+})
